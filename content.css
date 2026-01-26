@@ -3,10 +3,15 @@ article {
   flex-direction: column;
   gap: 1ch;
   padding-right: 1ch;
+  font-family: Georgia, "Times New Roman", Times, serif;
 }
 
 .testimonial {
   background-color: lightgrey;
   padding: 2ch;
+  font-family:
+    "Lucida Sans", "Lucida Sans Regular", "Lucida Grande",
+    "Lucida Sans Unicode", Geneva, Verdana, sans-serif;
   font-style: italic;
+  font-size: 12px;
 }

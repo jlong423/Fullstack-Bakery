@@ -12,7 +12,7 @@ aside ul {
 }
 
 aside li {
-  background-color: firebrick;
+  background-color: black;
   width: 100%;
   border-radius: 5px;
   padding: 1ch;
@@ -21,5 +21,6 @@ aside li {
 
 aside li:hover {
   cursor: pointer;
-  background-color: crimson;
+  background-color: orange;
+  color: black;
 }
