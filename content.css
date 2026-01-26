@@ -1,0 +1,12 @@
+article {
+  display: flex;
+  flex-direction: column;
+  gap: 1ch;
+  padding-right: 1ch;
+}
+
+.testimonial {
+  background-color: lightgrey;
+  padding: 2ch;
+  font-style: italic;
+}
